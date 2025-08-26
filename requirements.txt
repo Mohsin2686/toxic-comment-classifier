@@ -1,0 +1,8 @@
+# Add your dependencies here
+transformers
+datasets
+torch
+scikit-learn
+gradio
+pandas
+numpy
