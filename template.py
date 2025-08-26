@@ -17,7 +17,8 @@ def create_project_structure():
         os.path.join("src", "data_loader.py"),
         os.path.join("src", "train.py"),
         os.path.join("src", "evaluate.py"),
-        os.path.join("src", "predict.py")
+        os.path.join("src", "predict.py"),
+        os.path.join("src", "__init__.py")
     ]
     
     # Create all directories
